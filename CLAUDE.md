@@ -14,3 +14,5 @@
 - Add comments when necessary.
 - Follow Conventional Commits.
 - Prefer simple solutions.
+- Write modular code.
+- Prefer reusable functions.
